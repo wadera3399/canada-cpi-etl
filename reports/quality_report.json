@@ -1,0 +1,34 @@
+{
+  "row_counts": {
+    "rows_in": 1158928,
+    "dropped_invalid_date": 0,
+    "dropped_missing_key": 0,
+    "filtered_before_start_year": 60807,
+    "dropped_missing_value": 0,
+    "dropped_non_positive_value": 58,
+    "dropped_duplicates": 0,
+    "rows_out": 1098063
+  },
+  "quality_checks": [
+    {
+      "check": "table_is_not_empty",
+      "passed": true
+    },
+    {
+      "check": "no_null_keys",
+      "passed": true
+    },
+    {
+      "check": "unique_keys",
+      "passed": true
+    },
+    {
+      "check": "cpi_values_are_positive",
+      "passed": true
+    },
+    {
+      "check": "no_dates_in_the_future",
+      "passed": true
+    }
+  ]
+}
